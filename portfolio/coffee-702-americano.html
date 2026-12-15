@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COFFEE 702 시그니처 아메리카노 — 860px 상세페이지</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #f3f4f6;
+      color: #111827;
+      font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .canvas-860 {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    .sample-ribbon {
+      background: #111827;
+      color: #f5c26b;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 10px 16px;
+    }
+    .sec { padding: 72px 48px; }
+    .sec-dark { background: #111318; color: #f9fafb; }
+    .sec-warm { background: #faf7f2; }
+    .sec-soft { background: #f8fafc; }
+
+    /* HERO */
+    .hero { text-align: center; padding: 80px 48px 64px; background: linear-gradient(180deg, #111318 0%, #1c202a 100%); color: #fff; }
+    .hero-kicker {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #e5b869;
+      border: 1px solid rgba(229,184,105,0.45);
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+    .hero-headline {
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.025em;
+      margin-bottom: 18px;
+      word-break: keep-all;
+    }
+    .hero-sub {
+      font-size: 20px;
+      color: #cbd5e1;
+      max-width: 640px;
+      margin: 0 auto 28px;
+      word-break: keep-all;
+    }
+    .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 40px; }
+    .badge {
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #f8fafc;
+      padding: 8px 18px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .hero-photo-wrap {
+      border-radius: 20px;
+      overflow: hidden;
+      background: #fff;
+      border: 4px solid rgba(229,184,105,0.35);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .hero-photo { width: 100%; height: auto; display: block; object-fit: cover; }
+    .hero-photo-placeholder {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 84px 32px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #232836 0%, #171a24 100%);
+      border: 2px dashed rgba(229,184,105,0.55);
+    }
+    .ph-tag { color: #e5b869; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; margin-bottom: 12px; }
+    .ph-title { font-size: 28px; font-weight: 800; color: #fff; margin-bottom: 8px; }
+    .ph-sub { font-size: 15px; color: #94a3b8; }
+
+    /* SECTION HEADERS */
+    .sec-eyebrow {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: #b47b2b;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .sec-title {
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      text-align: center;
+      margin-bottom: 36px;
+      word-break: keep-all;
+    }
+
+    /* EMPATHY CHECKLIST */
+    .check-list { display: grid; gap: 14px; }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-left: 5px solid #c58b32;
+      border-radius: 14px;
+      padding: 20px 24px;
+      font-size: 18px;
+      font-weight: 600;
+      word-break: keep-all;
+    }
+    .check-num {
+      font-size: 16px;
+      font-weight: 800;
+      color: #b47b2b;
+      min-width: 32px;
+    }
+
+    /* SELLING POINTS */
+    .points-stack { display: grid; gap: 28px; }
+    .point-card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 20px;
+      padding: 36px 34px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.04);
+    }
+    .point-meta {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: #ffffff;
+      background: #111318;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .point-title {
+      font-size: 28px;
+      font-weight: 800;
+      color: #111827;
+      margin-bottom: 14px;
+      word-break: keep-all;
+    }
+    .point-body {
+      font-size: 18px;
+      color: #374151;
+      margin-bottom: 18px;
+      word-break: keep-all;
+    }
+    .point-highlight {
+      background: #fef7ea;
+      border-left: 4px solid #c58b32;
+      padding: 14px 18px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #7c4d12;
+    }
+    .point-photo { margin-top: 22px; border-radius: 14px; overflow: hidden; border: 1px solid #e5e7eb; }
+    .point-photo img { width: 100%; height: auto; display: block; }
+
+    /* USAGE STEPS */
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .step-card {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 26px 22px;
+      text-align: center;
+    }
+    .step-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      color: #b47b2b;
+      background: #fef3c7;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .step-title { font-size: 19px; font-weight: 800; margin-bottom: 8px; word-break: keep-all; }
+    .step-desc { font-size: 15px; color: #4b5563; word-break: keep-all; }
+
+    /* SPEC TABLE */
+    .spec-table { width: 100%; border-collapse: collapse; border-top: 2px solid #111827; }
+    .spec-table th, .spec-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid #e5e7eb;
+      text-align: left;
+      font-size: 16px;
+    }
+    .spec-table th { width: 28%; background: #f8fafc; font-weight: 700; color: #1f2937; }
+    .spec-table td { color: #374151; }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 16px; }
+    .faq-item { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 22px 24px; }
+    .faq-q { font-size: 18px; font-weight: 800; color: #111827; margin-bottom: 8px; }
+    .faq-a { font-size: 16px; color: #4b5563; }
+    .q-mark { color: #b47b2b; margin-right: 4px; }
+    .a-mark { color: #111827; font-weight: 800; margin-right: 4px; }
+
+    /* CLOSING */
+    .closing { text-align: center; padding: 72px 48px; background: #111318; color: #fff; }
+    .closing h2 { font-size: 32px; font-weight: 800; margin-bottom: 14px; word-break: keep-all; }
+    .closing p { font-size: 18px; color: #cbd5e1; margin-bottom: 24px; }
+    .price-pill {
+      display: inline-block;
+      background: #e5b869;
+      color: #111318;
+      font-size: 20px;
+      font-weight: 800;
+      padding: 12px 28px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+    .seo-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; opacity: 0.75; }
+    .seo-chip { font-size: 13px; color: #cbd5e1; background: rgba(255,255,255,0.08); padding: 4px 10px; border-radius: 6px; }
+
+    .custom-compare-wrap { padding: 48px; background: #ffffff; border-top: 1px solid #e5e7eb; }
+
+    @media (max-width: 640px) {
+      .sec, .hero, .closing { padding: 48px 22px; }
+      .hero-headline { font-size: 30px; }
+      .sec-title { font-size: 26px; }
+      .steps-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="canvas-860">
+    <div class="sample-ribbon">SAMPLE DETAIL PAGE · 셀러원샷 스튜디오702 860px 쿠팡/스마트스토어 납품 표준 템플릿</div>
+
+    <section class="hero">
+      <div class="hero-kicker">THE 1ST COLLECTION · COFFEE 702</div>
+      <h1 class="hero-headline">풍성한 황금빛 크레마, COFFEE 702 시그니처 아메리카노</h1>
+      <p class="hero-sub">매장 카운터 위에서 휴대폰으로 찍은 사진 한 장을 브랜드 로고 1px 훼손 없이 스튜디오 대표컷으로 완성했습니다.</p>
+      <div class="badges"><span class="badge">크레마 질감 원본 보존</span><span class="badge">COFFEE 702 로고 오차 0/255</span><span class="badge">배달앱 · 스토어 7종 규격</span></div>
+      <div class="hero-photo-wrap"><img src="../assets/portfolio/coffee-702-americano-after.jpg" alt="COFFEE 702 시그니처 아메리카노" class="hero-photo" /></div>
+    </section>
+
+    <section class="sec sec-warm">
+      <div class="sec-eyebrow">CHECK POINT</div>
+      <h2 class="sec-title">카페·식음료·원두 셀러라면 이런 고민 한 번쯤 해보셨죠?</h2>
+      <div class="check-list">
+      <div class="check-item">
+        <span class="check-num">01</span>
+        <span class="check-text">배달앱·스마트스토어에 올릴 메뉴 사진이 어둡거나 배경이 지저분해 클릭률이 아쉬웠던 분</span>
+      </div>
+      <div class="check-item">
+        <span class="check-num">02</span>
+        <span class="check-text">매장 자체 로고가 인쇄된 컵·패키지를 AI로 보정했더니 글자가 깨져 못 썼던 분</span>
+      </div>
+      <div class="check-item">
+        <span class="check-num">03</span>
+        <span class="check-text">신메뉴가 나올 때마다 스튜디오 촬영 비용과 일정을 맞추기 부담스러우셨던 분</span>
+      </div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eyebrow">WHY THIS PRODUCT</div>
+      <h2 class="sec-title">선택해야 하는 3가지 확실한 이유</h2>
+      <div class="points-stack">
+      <article class="point-card">
+        <div class="point-meta">POINT 01</div>
+        <h3 class="point-title">THE 1ST COLLECTION COFFEE 702 — 로고 100% 선명도 유지</h3>
+        <p class="point-body">머그컵 정면의 작은 영문 로고와 숫자까지 AI가 다시 그리지 않고 실물 사진의 픽셀을 그대로 복원해, 확대해도 흔들림 없는 인쇄 품질을 유지합니다.</p>
+        <div class="point-highlight">라벨·로고 오차 0/255 검수 통과 (실물 픽셀 100% 보존)</div>
+        <div class="point-photo"><img src="../assets/portfolio/coffee-702-americano-detail.jpg" alt="THE 1ST COLLECTION COFFEE 702 — 로고 100% 선명도 유지" /></div>
+      </article>
+      <article class="point-card">
+        <div class="point-meta">POINT 02</div>
+        <h3 class="point-title">음료 표면의 황금빛 크레마와 컵 손잡이까지 깔끔한 분리</h3>
+        <p class="point-body">복잡한 대리석 카운터 배경과 반사광을 정리하고, 머그컵 손잡이 안쪽 여백까지 깔끔하게 분리해 순백색 배경 위 자연스러운 그림자를 입혔습니다.</p>
+        <div class="point-highlight">배달앱 대표 메뉴 · 쿠팡/스마트스토어 원두·콜드브루 상세컷 즉시 활용</div>
+        <div class="point-photo"><img src="../assets/portfolio/coffee-702-americano-after.jpg" alt="음료 표면의 황금빛 크레마와 컵 손잡이까지 깔끔한 분리" /></div>
+      </article>
+      <article class="point-card">
+        <div class="point-meta">POINT 03</div>
+        <h3 class="point-title">매장 메뉴판·배달앱·인스타그램 규격 한 번에 납품</h3>
+        <p class="point-body">정사각형 대표컷(1000×1000), 상세페이지용(860px), 인스타 피드(1080×1350)·스토리(1080×1920)까지 폴더별로 자동 정리해 드립니다.</p>
+        <div class="point-highlight">실제 원두 원산지·로스팅 포인트·카페인 정보는 매장 공식 스펙 기재</div>
+        <div class="point-photo"><img src="../assets/portfolio/coffee-702-americano-after.jpg" alt="매장 메뉴판·배달앱·인스타그램 규격 한 번에 납품" /></div>
+      </article></div>
+    </section>
+
+    
+
+    
+    <section class="sec sec-soft">
+      <div class="sec-eyebrow">HOW TO USE</div>
+      <h2 class="sec-title">카페·F&amp;B 상품 활용 예시</h2>
+      <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-badge">STEP 1</div>
+        <div class="step-title">배달앱 대표 메뉴</div>
+        <div class="step-desc">배민·쿠팡이츠·요기요 메뉴 리스트에서 시선을 끄는 깔끔한 대표컷으로 등록합니다.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-badge">STEP 2</div>
+        <div class="step-title">스마트스토어 입점</div>
+        <div class="step-desc">매장 자체 원두·드립백·콜드브루 병음료 온라인 판매 상세페이지에 적용합니다.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-badge">STEP 3</div>
+        <div class="step-title">인스타 · 매장 TV</div>
+        <div class="step-desc">인스타그램 피드·스토리 홍보 및 매장 디지털 메뉴판 이미지로 활용합니다.</div>
+      </div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eyebrow">PRODUCT INFORMATION</div>
+      <h2 class="sec-title">상품 상세 스펙 및 구성</h2>
+      <table class="spec-table">
+        <tbody>
+      <tr>
+        <th>상품명</th>
+        <td>COFFEE 702 시그니처 아메리카노 (자체 브랜드 실물 포트폴리오)</td>
+      </tr>
+      <tr>
+        <th>원본 처리 결과</th>
+        <td>라벨/로고 오차 0/255 · 쿠팡/스마트스토어/인스타 7종 규격 완료</td>
+      </tr>
+      <tr>
+        <th>원두 / 용량 / 알레르기 안내</th>
+        <td>[매장 공식 정보 입력 필요]</td>
+      </tr>
+      <tr>
+        <th>표시광고 안내</th>
+        <td>실제 판매 시 식품표시광고법 기준 필수 표기사항 확인 후 등록</td>
+      </tr></tbody>
+      </table>
+    </section>
+
+    
+    <section class="sec sec-warm">
+      <div class="sec-eyebrow">Q &amp; A</div>
+      <h2 class="sec-title">구매 전 자주 묻는 질문</h2>
+      <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q"><span class="q-mark">Q.</span> 매장 카운터에서 폰으로 찍은 음료 사진도 이렇게 깔끔해지나요?</div>
+        <div class="faq-a"><span class="a-mark">A.</span> 네. 초점이 맞고 컵 전체가 잘리지 않게 찍어주시면 복잡한 카운터 배경을 깔끔하게 분리하고 로고는 원본 그대로 유지합니다.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span class="q-mark">Q.</span> 원두 봉투나 콜드브루 병 제품도 같은 방식으로 가능한가요?</div>
+        <div class="faq-a"><span class="a-mark">A.</span> 물론입니다. 포장 라벨과 영양성분표 글자가 뭉개지지 않기 때문에 식품·음료 셀러분들께 특히 적합합니다.</div>
+      </div></div>
+    </section>
+
+    <section class="closing">
+      <h2>폰사진 한 장으로 완성한 COFFEE 702 아메리카노 860px 상세페이지</h2>
+      <p>셀러원샷 스튜디오702 자체 브랜드 실물 포트폴리오 · 로고 픽셀 100% 보존</p>
+      <div class="price-pill">[판매가 입력]</div>
+      <div class="seo-chips"><span class="seo-chip">#COFFEE702</span><span class="seo-chip">#아메리카노</span><span class="seo-chip">#시그니처커피</span><span class="seo-chip">#카페메뉴사진</span><span class="seo-chip">#배달앱대표사진</span><span class="seo-chip">#스마트스토어원두</span></div>
+      <div style="margin-top:26px;font-size:12px;color:#94a3b8;line-height:1.6;">※ 본 상세페이지의 스펙·성분·효능 정보는 판매자 제공 자료 기준이며, 최종 표시광고 법령 준수 및 마켓 규격 확인 후 등록해 주세요.</div>
+    </section>
+  </main>
+</body>
+</html>

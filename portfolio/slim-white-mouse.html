@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>화이트 슬림 무선 마우스 (실버 메탈 휠) — 860px 상세페이지</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #f3f4f6;
+      color: #111827;
+      font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .canvas-860 {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    .sample-ribbon {
+      background: #111827;
+      color: #f5c26b;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 10px 16px;
+    }
+    .sec { padding: 72px 48px; }
+    .sec-dark { background: #111318; color: #f9fafb; }
+    .sec-warm { background: #faf7f2; }
+    .sec-soft { background: #f8fafc; }
+
+    /* HERO */
+    .hero { text-align: center; padding: 80px 48px 64px; background: linear-gradient(180deg, #111318 0%, #1c202a 100%); color: #fff; }
+    .hero-kicker {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #e5b869;
+      border: 1px solid rgba(229,184,105,0.45);
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+    .hero-headline {
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.025em;
+      margin-bottom: 18px;
+      word-break: keep-all;
+    }
+    .hero-sub {
+      font-size: 20px;
+      color: #cbd5e1;
+      max-width: 640px;
+      margin: 0 auto 28px;
+      word-break: keep-all;
+    }
+    .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 40px; }
+    .badge {
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #f8fafc;
+      padding: 8px 18px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .hero-photo-wrap {
+      border-radius: 20px;
+      overflow: hidden;
+      background: #fff;
+      border: 4px solid rgba(229,184,105,0.35);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .hero-photo { width: 100%; height: auto; display: block; object-fit: cover; }
+    .hero-photo-placeholder {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 84px 32px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #232836 0%, #171a24 100%);
+      border: 2px dashed rgba(229,184,105,0.55);
+    }
+    .ph-tag { color: #e5b869; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; margin-bottom: 12px; }
+    .ph-title { font-size: 28px; font-weight: 800; color: #fff; margin-bottom: 8px; }
+    .ph-sub { font-size: 15px; color: #94a3b8; }
+
+    /* SECTION HEADERS */
+    .sec-eyebrow {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: #b47b2b;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .sec-title {
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      text-align: center;
+      margin-bottom: 36px;
+      word-break: keep-all;
+    }
+
+    /* EMPATHY CHECKLIST */
+    .check-list { display: grid; gap: 14px; }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-left: 5px solid #c58b32;
+      border-radius: 14px;
+      padding: 20px 24px;
+      font-size: 18px;
+      font-weight: 600;
+      word-break: keep-all;
+    }
+    .check-num {
+      font-size: 16px;
+      font-weight: 800;
+      color: #b47b2b;
+      min-width: 32px;
+    }
+
+    /* SELLING POINTS */
+    .points-stack { display: grid; gap: 28px; }
+    .point-card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 20px;
+      padding: 36px 34px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.04);
+    }
+    .point-meta {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: #ffffff;
+      background: #111318;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .point-title {
+      font-size: 28px;
+      font-weight: 800;
+      color: #111827;
+      margin-bottom: 14px;
+      word-break: keep-all;
+    }
+    .point-body {
+      font-size: 18px;
+      color: #374151;
+      margin-bottom: 18px;
+      word-break: keep-all;
+    }
+    .point-highlight {
+      background: #fef7ea;
+      border-left: 4px solid #c58b32;
+      padding: 14px 18px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #7c4d12;
+    }
+    .point-photo { margin-top: 22px; border-radius: 14px; overflow: hidden; border: 1px solid #e5e7eb; }
+    .point-photo img { width: 100%; height: auto; display: block; }
+
+    /* USAGE STEPS */
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .step-card {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 26px 22px;
+      text-align: center;
+    }
+    .step-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      color: #b47b2b;
+      background: #fef3c7;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .step-title { font-size: 19px; font-weight: 800; margin-bottom: 8px; word-break: keep-all; }
+    .step-desc { font-size: 15px; color: #4b5563; word-break: keep-all; }
+
+    /* SPEC TABLE */
+    .spec-table { width: 100%; border-collapse: collapse; border-top: 2px solid #111827; }
+    .spec-table th, .spec-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid #e5e7eb;
+      text-align: left;
+      font-size: 16px;
+    }
+    .spec-table th { width: 28%; background: #f8fafc; font-weight: 700; color: #1f2937; }
+    .spec-table td { color: #374151; }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 16px; }
+    .faq-item { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 22px 24px; }
+    .faq-q { font-size: 18px; font-weight: 800; color: #111827; margin-bottom: 8px; }
+    .faq-a { font-size: 16px; color: #4b5563; }
+    .q-mark { color: #b47b2b; margin-right: 4px; }
+    .a-mark { color: #111827; font-weight: 800; margin-right: 4px; }
+
+    /* CLOSING */
+    .closing { text-align: center; padding: 72px 48px; background: #111318; color: #fff; }
+    .closing h2 { font-size: 32px; font-weight: 800; margin-bottom: 14px; word-break: keep-all; }
+    .closing p { font-size: 18px; color: #cbd5e1; margin-bottom: 24px; }
+    .price-pill {
+      display: inline-block;
+      background: #e5b869;
+      color: #111318;
+      font-size: 20px;
+      font-weight: 800;
+      padding: 12px 28px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+    .seo-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; opacity: 0.75; }
+    .seo-chip { font-size: 13px; color: #cbd5e1; background: rgba(255,255,255,0.08); padding: 4px 10px; border-radius: 6px; }
+
+    .custom-compare-wrap { padding: 48px; background: #ffffff; border-top: 1px solid #e5e7eb; }
+
+    @media (max-width: 640px) {
+      .sec, .hero, .closing { padding: 48px 22px; }
+      .hero-headline { font-size: 30px; }
+      .sec-title { font-size: 26px; }
+      .steps-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="canvas-860">
+    <div class="sample-ribbon">SAMPLE DETAIL PAGE · 셀러원샷 스튜디오702 860px 쿠팡/스마트스토어 납품 표준 템플릿</div>
+
+    <section class="hero">
+      <div class="hero-kicker">MINIMAL DESK · REAL PHOTO PORTFOLIO</div>
+      <h1 class="hero-headline">책상 위를 깔끔하게 채우는 글로시 화이트 슬림 마우스</h1>
+      <p class="hero-sub">군더더기 없는 유광 화이트 바디에 실버 텍스처 휠과 슬림 레드 라인으로 포인트를 더했습니다.</p>
+      <div class="badges"><span class="badge">글로시 화이트 바디</span><span class="badge">실버 텍스처 휠</span><span class="badge">슬림 휴대 디자인</span></div>
+      <div class="hero-photo-wrap"><img src="../assets/portfolio/slim-white-mouse-after.jpg" alt="화이트 슬림 무선 마우스 (실버 메탈 휠)" class="hero-photo" /></div>
+    </section>
+
+    <section class="sec sec-warm">
+      <div class="sec-eyebrow">CHECK POINT</div>
+      <h2 class="sec-title">이런 데스크 환경을 원하신다면 잘 어울립니다</h2>
+      <div class="check-list">
+      <div class="check-item">
+        <span class="check-num">01</span>
+        <span class="check-text">화이트 톤 데스크테리어에 어울리는 군더더기 없는 마우스를 찾으시는 분</span>
+      </div>
+      <div class="check-item">
+        <span class="check-num">02</span>
+        <span class="check-text">노트북 파우치에 쏙 들어가는 얇은 슬림 디자인을 선호하시는 분</span>
+      </div>
+      <div class="check-item">
+        <span class="check-num">03</span>
+        <span class="check-text">손끝 감촉이 또렷한 메탈 텍스처 스크롤 휠을 원하시는 분</span>
+      </div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eyebrow">WHY THIS PRODUCT</div>
+      <h2 class="sec-title">선택해야 하는 3가지 확실한 이유</h2>
+      <div class="points-stack">
+      <article class="point-card">
+        <div class="point-meta">POINT 01</div>
+        <h3 class="point-title">어느 책상에도 자연스러운 유광 화이트 실루엣</h3>
+        <p class="point-body">불필요한 장식을 덜어낸 매끈한 좌우 대칭 곡선 디자인으로 사무실·카페·홈오피스 어디에나 깔끔하게 어우러집니다.</p>
+        <div class="point-highlight">폰사진 원본에서 배경만 100% 제거한 실물 컷 적용</div>
+        <div class="point-photo"><img src="../assets/portfolio/slim-white-mouse-detail.jpg" alt="어느 책상에도 자연스러운 유광 화이트 실루엣" /></div>
+      </article>
+      <article class="point-card">
+        <div class="point-meta">POINT 02</div>
+        <h3 class="point-title">미끄럼을 줄여주는 텍스처 실버 스크롤 휠</h3>
+        <p class="point-body">중앙 메탈 톤 스크롤 휠에 미세한 패턴을 적용해 문서와 웹페이지 스크롤 시 안정적인 조작감을 제공합니다.</p>
+        <div class="point-highlight">중앙 버튼 배치로 직관적인 한 손 조작</div>
+        <div class="point-photo"><img src="../assets/portfolio/slim-white-mouse-after.jpg" alt="미끄럼을 줄여주는 텍스처 실버 스크롤 휠" /></div>
+      </article>
+      <article class="point-card">
+        <div class="point-meta">POINT 03</div>
+        <h3 class="point-title">가방에 가볍게 챙기는 슬림 프로파일</h3>
+        <p class="point-body">부피감이 적은 슬림한 높이로 노트북·태블릿과 함께 외근이나 카페 작업 시 간편하게 휴대할 수 있습니다.</p>
+        <div class="point-highlight">상세 무게·연결 방식·배터리 사양은 셀러 실측값 기입</div>
+        <div class="point-photo"><img src="../assets/portfolio/slim-white-mouse-after.jpg" alt="가방에 가볍게 챙기는 슬림 프로파일" /></div>
+      </article></div>
+    </section>
+
+    
+
+    
+    <section class="sec sec-soft">
+      <div class="sec-eyebrow">HOW TO USE</div>
+      <h2 class="sec-title">간편한 시작 가이드</h2>
+      <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-badge">STEP 1</div>
+        <div class="step-title">전원 확인</div>
+        <div class="step-desc">하단 전원 스위치 및 배터리/충전 상태를 확인합니다.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-badge">STEP 2</div>
+        <div class="step-title">기기 연결</div>
+        <div class="step-desc">리시버 또는 블루투스 연결 방식에 맞춰 노트북에 연결합니다.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-badge">STEP 3</div>
+        <div class="step-title">DPI 조절</div>
+        <div class="step-desc">상단 중앙 버튼으로 작업 속도에 맞게 포인터 감도를 맞춥니다.</div>
+      </div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eyebrow">PRODUCT INFORMATION</div>
+      <h2 class="sec-title">상품 상세 스펙 및 구성</h2>
+      <table class="spec-table">
+        <tbody>
+      <tr>
+        <th>상품명</th>
+        <td>화이트 슬림 무선 마우스 (실물 포트폴리오 샘플)</td>
+      </tr>
+      <tr>
+        <th>외관 색상</th>
+        <td>글로시 화이트 + 실버 휠 + 레드 포인트 라인</td>
+      </tr>
+      <tr>
+        <th>연결 방식 / 무게</th>
+        <td>[셀러 입력 필요]</td>
+      </tr>
+      <tr>
+        <th>구성품 / KC 인증번호</th>
+        <td>[셀러 입력 필요]</td>
+      </tr></tbody>
+      </table>
+    </section>
+
+    
+    <section class="sec sec-warm">
+      <div class="sec-eyebrow">Q &amp; A</div>
+      <h2 class="sec-title">구매 전 자주 묻는 질문</h2>
+      <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q"><span class="q-mark">Q.</span> 사진이 보정이나 합성이 아닌 실제 제품인가요?</div>
+        <div class="faq-a"><span class="a-mark">A.</span> 네, 실물 폰사진의 픽셀을 그대로 보존하고 배경만 순백색으로 정리한 대표컷입니다.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span class="q-mark">Q.</span> 노트북·맥북·태블릿 호환 여부는 어떻게 확인하나요?</div>
+        <div class="faq-a"><span class="a-mark">A.</span> 실제 판매 등록 시 상품 상세 스펙표의 지원 OS 및 연결 방식 항목을 기재해 드립니다.</div>
+      </div></div>
+    </section>
+
+    <section class="closing">
+      <h2>폰사진 한 장으로 완성한 화이트 슬림 마우스 860px 상세페이지</h2>
+      <p>셀러원샷 스튜디오702 실물 포트폴리오 샘플 — 라벨·제품 픽셀 100% 보존</p>
+      <div class="price-pill">[셀러 판매가 입력]</div>
+      <div class="seo-chips"><span class="seo-chip">#화이트무선마우스</span><span class="seo-chip">#슬림마우스</span><span class="seo-chip">#데스크테리어</span><span class="seo-chip">#사무용마우스</span><span class="seo-chip">#휴대용마우스</span></div>
+    </section>
+  </main>
+</body>
+</html>

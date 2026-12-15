@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>빈티지 키친 일러스트 사각 트레이 (걸이형) — 860px 상세페이지</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #f3f4f6;
+      color: #111827;
+      font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .canvas-860 {
+      max-width: 860px;
+      margin: 0 auto;
+      background: #ffffff;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    .sample-ribbon {
+      background: #111827;
+      color: #f5c26b;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 10px 16px;
+    }
+    .sec { padding: 72px 48px; }
+    .sec-dark { background: #111318; color: #f9fafb; }
+    .sec-warm { background: #faf7f2; }
+    .sec-soft { background: #f8fafc; }
+
+    /* HERO */
+    .hero { text-align: center; padding: 80px 48px 64px; background: linear-gradient(180deg, #111318 0%, #1c202a 100%); color: #fff; }
+    .hero-kicker {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #e5b869;
+      border: 1px solid rgba(229,184,105,0.45);
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+    .hero-headline {
+      font-size: 44px;
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.025em;
+      margin-bottom: 18px;
+      word-break: keep-all;
+    }
+    .hero-sub {
+      font-size: 20px;
+      color: #cbd5e1;
+      max-width: 640px;
+      margin: 0 auto 28px;
+      word-break: keep-all;
+    }
+    .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 40px; }
+    .badge {
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #f8fafc;
+      padding: 8px 18px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .hero-photo-wrap {
+      border-radius: 20px;
+      overflow: hidden;
+      background: #fff;
+      border: 4px solid rgba(229,184,105,0.35);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .hero-photo { width: 100%; height: auto; display: block; object-fit: cover; }
+    .hero-photo-placeholder {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 84px 32px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #232836 0%, #171a24 100%);
+      border: 2px dashed rgba(229,184,105,0.55);
+    }
+    .ph-tag { color: #e5b869; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; margin-bottom: 12px; }
+    .ph-title { font-size: 28px; font-weight: 800; color: #fff; margin-bottom: 8px; }
+    .ph-sub { font-size: 15px; color: #94a3b8; }
+
+    /* SECTION HEADERS */
+    .sec-eyebrow {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: #b47b2b;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .sec-title {
+      font-size: 34px;
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      text-align: center;
+      margin-bottom: 36px;
+      word-break: keep-all;
+    }
+
+    /* EMPATHY CHECKLIST */
+    .check-list { display: grid; gap: 14px; }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-left: 5px solid #c58b32;
+      border-radius: 14px;
+      padding: 20px 24px;
+      font-size: 18px;
+      font-weight: 600;
+      word-break: keep-all;
+    }
+    .check-num {
+      font-size: 16px;
+      font-weight: 800;
+      color: #b47b2b;
+      min-width: 32px;
+    }
+
+    /* SELLING POINTS */
+    .points-stack { display: grid; gap: 28px; }
+    .point-card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 20px;
+      padding: 36px 34px;
+      box-shadow: 0 8px 24px rgba(15,23,42,0.04);
+    }
+    .point-meta {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: #ffffff;
+      background: #111318;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .point-title {
+      font-size: 28px;
+      font-weight: 800;
+      color: #111827;
+      margin-bottom: 14px;
+      word-break: keep-all;
+    }
+    .point-body {
+      font-size: 18px;
+      color: #374151;
+      margin-bottom: 18px;
+      word-break: keep-all;
+    }
+    .point-highlight {
+      background: #fef7ea;
+      border-left: 4px solid #c58b32;
+      padding: 14px 18px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      color: #7c4d12;
+    }
+    .point-photo { margin-top: 22px; border-radius: 14px; overflow: hidden; border: 1px solid #e5e7eb; }
+    .point-photo img { width: 100%; height: auto; display: block; }
+
+    /* USAGE STEPS */
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .step-card {
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 26px 22px;
+      text-align: center;
+    }
+    .step-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      color: #b47b2b;
+      background: #fef3c7;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .step-title { font-size: 19px; font-weight: 800; margin-bottom: 8px; word-break: keep-all; }
+    .step-desc { font-size: 15px; color: #4b5563; word-break: keep-all; }
+
+    /* SPEC TABLE */
+    .spec-table { width: 100%; border-collapse: collapse; border-top: 2px solid #111827; }
+    .spec-table th, .spec-table td {
+      padding: 16px 20px;
+      border-bottom: 1px solid #e5e7eb;
+      text-align: left;
+      font-size: 16px;
+    }
+    .spec-table th { width: 28%; background: #f8fafc; font-weight: 700; color: #1f2937; }
+    .spec-table td { color: #374151; }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 16px; }
+    .faq-item { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 22px 24px; }
+    .faq-q { font-size: 18px; font-weight: 800; color: #111827; margin-bottom: 8px; }
+    .faq-a { font-size: 16px; color: #4b5563; }
+    .q-mark { color: #b47b2b; margin-right: 4px; }
+    .a-mark { color: #111827; font-weight: 800; margin-right: 4px; }
+
+    /* CLOSING */
+    .closing { text-align: center; padding: 72px 48px; background: #111318; color: #fff; }
+    .closing h2 { font-size: 32px; font-weight: 800; margin-bottom: 14px; word-break: keep-all; }
+    .closing p { font-size: 18px; color: #cbd5e1; margin-bottom: 24px; }
+    .price-pill {
+      display: inline-block;
+      background: #e5b869;
+      color: #111318;
+      font-size: 20px;
+      font-weight: 800;
+      padding: 12px 28px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+    .seo-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; opacity: 0.75; }
+    .seo-chip { font-size: 13px; color: #cbd5e1; background: rgba(255,255,255,0.08); padding: 4px 10px; border-radius: 6px; }
+
+    .custom-compare-wrap { padding: 48px; background: #ffffff; border-top: 1px solid #e5e7eb; }
+
+    @media (max-width: 640px) {
+      .sec, .hero, .closing { padding: 48px 22px; }
+      .hero-headline { font-size: 30px; }
+      .sec-title { font-size: 26px; }
+      .steps-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="canvas-860">
+    <div class="sample-ribbon">SAMPLE DETAIL PAGE · 셀러원샷 스튜디오702 860px 쿠팡/스마트스토어 납품 표준 템플릿</div>
+
+    <section class="hero">
+      <div class="hero-kicker">VINTAGE KITCHEN · REAL PHOTO PORTFOLIO</div>
+      <h1 class="hero-headline">걸어두기만 해도 주방 분위기가 살아나는 빈티지 일러스트 트레이</h1>
+      <p class="hero-sub">따뜻한 우드 톤 바탕에 파스텔 타일 테두리와 빈티지 키친 일러스트를 담았습니다.</p>
+      <div class="badges"><span class="badge">파스텔 타일 테두리</span><span class="badge">상단 벽걸이 홀</span><span class="badge">빈티지 감성 일러스트</span></div>
+      <div class="hero-photo-wrap"><img src="../assets/portfolio/vintage-kitchen-tray-after.jpg" alt="빈티지 키친 일러스트 사각 트레이 (걸이형)" class="hero-photo" /></div>
+    </section>
+
+    <section class="sec sec-warm">
+      <div class="sec-eyebrow">CHECK POINT</div>
+      <h2 class="sec-title">이런 주방·홈카페 스타일을 좋아하신다면 추천합니다</h2>
+      <div class="check-list">
+      <div class="check-item">
+        <span class="check-num">01</span>
+        <span class="check-text">무채색 주방에 따뜻한 빈티지 컬러 포인트를 더하고 싶으신 분</span>
+      </div>
+      <div class="check-item">
+        <span class="check-num">02</span>
+        <span class="check-text">사용하지 않을 때도 벽에 걸어 인테리어 소품처럼 보관하고 싶으신 분</span>
+      </div>
+      <div class="check-item">
+        <span class="check-num">03</span>
+        <span class="check-text">디저트·티타임 플레이팅에 감성적인 트레이를 찾으시는 분</span>
+      </div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eyebrow">WHY THIS PRODUCT</div>
+      <h2 class="sec-title">선택해야 하는 3가지 확실한 이유</h2>
+      <div class="points-stack">
+      <article class="point-card">
+        <div class="point-meta">POINT 01</div>
+        <h3 class="point-title">따뜻한 파스텔 체크 테두리와 빈티지 키친 아트웍</h3>
+        <p class="point-body">그린·코랄·블루·머스터드 톤의 사각 테두리와 클래식한 주방 용품 일러스트가 어우러져 식탁과 주방 선반에 아늑한 분위기를 더해줍니다.</p>
+        <div class="point-highlight">실물 일러스트와 레터링 디테일 100% 원본 픽셀 보존</div>
+        <div class="point-photo"><img src="../assets/portfolio/vintage-kitchen-tray-detail.jpg" alt="따뜻한 파스텔 체크 테두리와 빈티지 키친 아트웍" /></div>
+      </article>
+      <article class="point-card">
+        <div class="point-meta">POINT 02</div>
+        <h3 class="point-title">보관과 데코를 동시에 해결하는 상단 걸이 홀</h3>
+        <p class="point-body">트레이 상단 중앙에 원형 걸이 홀이 있어 훅에 간편하게 걸어둘 수 있으며, 사용하지 않을 때도 벽면 포인트 소품으로 활용할 수 있습니다.</p>
+        <div class="point-highlight">좁은 주방에서도 공간을 덜 차지하는 수직 보관</div>
+        <div class="point-photo"><img src="../assets/portfolio/vintage-kitchen-tray-after.jpg" alt="보관과 데코를 동시에 해결하는 상단 걸이 홀" /></div>
+      </article>
+      <article class="point-card">
+        <div class="point-meta">POINT 03</div>
+        <h3 class="point-title">티타임 서빙부터 냄비·소품 플레이팅까지</h3>
+        <p class="point-body">머그잔과 디저트를 올려 홈카페 트레이로 활용하거나, 주방 소품을 정리하는 데코 보드로 다용도 활용이 가능합니다.</p>
+        <div class="point-highlight">실제 내열 온도·세척 주의사항은 셀러 스펙에 맞춰 기재</div>
+        <div class="point-photo"><img src="../assets/portfolio/vintage-kitchen-tray-after.jpg" alt="티타임 서빙부터 냄비·소품 플레이팅까지" /></div>
+      </article></div>
+    </section>
+
+    
+
+    
+    <section class="sec sec-soft">
+      <div class="sec-eyebrow">HOW TO USE</div>
+      <h2 class="sec-title">이렇게 활용해 보세요</h2>
+      <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-badge">STEP 1</div>
+        <div class="step-title">홈카페 서빙</div>
+        <div class="step-desc">커피잔과 간단한 디저트를 올려 감성 티타임 트레이로 연출합니다.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-badge">STEP 2</div>
+        <div class="step-title">주방 벽면 데코</div>
+        <div class="step-desc">상단 걸이 홀을 이용해 키친 벽면 훅에 걸어 인테리어 포인트로 활용합니다.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-badge">STEP 3</div>
+        <div class="step-title">간편 관리</div>
+        <div class="step-desc">사용 후 부드러운 천으로 닦아 건조해 보관합니다.</div>
+      </div></div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-eyebrow">PRODUCT INFORMATION</div>
+      <h2 class="sec-title">상품 상세 스펙 및 구성</h2>
+      <table class="spec-table">
+        <tbody>
+      <tr>
+        <th>상품명</th>
+        <td>빈티지 키친 일러스트 사각 트레이 (실물 포트폴리오 샘플)</td>
+      </tr>
+      <tr>
+        <th>디자인 특징</th>
+        <td>파스텔 타일 테두리 + Kitchen Utensils 일러스트 + 상단 걸이 홀</td>
+      </tr>
+      <tr>
+        <th>가로 × 세로 / 소재</th>
+        <td>[셀러 입력 필요]</td>
+      </tr>
+      <tr>
+        <th>제조국 / 세척 안내</th>
+        <td>[셀러 입력 필요]</td>
+      </tr></tbody>
+      </table>
+    </section>
+
+    
+    <section class="sec sec-warm">
+      <div class="sec-eyebrow">Q &amp; A</div>
+      <h2 class="sec-title">구매 전 자주 묻는 질문</h2>
+      <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q"><span class="q-mark">Q.</span> 일러스트나 영문 레터링이 AI로 다시 그려진 건가요?</div>
+        <div class="faq-a"><span class="a-mark">A.</span> 아니요. 실물 폰사진의 픽셀을 100% 그대로 복원해 원본 색상과 글씨를 왜곡 없이 유지했습니다.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span class="q-mark">Q.</span> 세척이나 내열 온도는 어떻게 되나요?</div>
+        <div class="faq-a"><span class="a-mark">A.</span> 실제 상품 등록 시 셀러님이 제공해 주신 소재·내열·식기세척기 가능 여부를 정확히 기재합니다.</div>
+      </div></div>
+    </section>
+
+    <section class="closing">
+      <h2>폰사진 한 장으로 완성한 빈티지 키친 트레이 860px 상세페이지</h2>
+      <p>셀러원샷 스튜디오702 실물 포트폴리오 샘플 — 일러스트·레터링 100% 원본 보존</p>
+      <div class="price-pill">[셀러 판매가 입력]</div>
+      <div class="seo-chips"><span class="seo-chip">#빈티지트레이</span><span class="seo-chip">#주방인테리어소품</span><span class="seo-chip">#걸이형트레이</span><span class="seo-chip">#홈카페트레이</span><span class="seo-chip">#일러스트도마</span></div>
+    </section>
+  </main>
+</body>
+</html>
