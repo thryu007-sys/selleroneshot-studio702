@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thryu007-sys.github.io/selleroneshot-studio702/sitemap.xml
