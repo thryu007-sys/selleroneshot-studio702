@@ -249,6 +249,26 @@
     .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--gold); }
     .form-msg { margin-top: 14px; font-size: 14px; font-weight: 700; text-align: center; }
 
+    /* FREE MINI TOOLS */
+    .tools-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    @media (max-width: 780px) { .tools-grid { grid-template-columns: 1fr; } }
+    .tool-card {
+      background: linear-gradient(180deg, rgba(229,184,105,0.08), var(--surface));
+      border: 1px solid rgba(229,184,105,0.45);
+      border-radius: 20px; padding: 28px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .tool-card:hover { transform: translateY(-3px); border-color: var(--gold); }
+    .tool-badge {
+      display: inline-block; align-self: flex-start;
+      font-size: 11px; font-weight: 900; letter-spacing: 0.08em;
+      color: #111318; background: var(--gold);
+      padding: 4px 11px; border-radius: 999px; margin-bottom: 10px;
+    }
+    .tool-card h3 { font-size: 20px; font-weight: 900; margin-bottom: 8px; word-break: keep-all; }
+    .tool-card p { font-size: 14px; color: var(--muted); word-break: keep-all; }
+
     footer {
       border-top: 1px solid var(--border);
       padding: 40px 24px; text-align: center;
@@ -263,8 +283,8 @@
       <nav class="nav-links">
         <a href="#portfolio">실물 Before/After</a>
         <a href="#why">차별점</a>
-        <a href="#process">진행 방식</a>
         <a href="#pricing">패키지 가격</a>
+        <a href="#free-tools" style="color:var(--gold);">무료 도구 2종</a>
         <a href="#order" class="nav-cta">무료 1컷 테스트 신청</a>
       </nav>
     </div>
@@ -512,6 +532,34 @@
             </ul>
           </div>
           <a href="#order" class="btn btn-dark" onclick="selectPlan('월 신상 5종 구독 (120만 원)')">월 구독 상담하기</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="free-tools" style="background:#0b0d12;border-top:1px solid var(--border);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FREE TOOLS · 로그인 없음 · 100% 무료</div>
+        <h2>셀러·사장님 무료 도구 2종 바로 쓰기</h2>
+        <p>회원가입이나 결제 없이 지금 바로 써보실 수 있는 셀러원샷 스튜디오702 무료 미니 툴입니다.</p>
+      </div>
+      <div class="tools-grid">
+        <div class="tool-card">
+          <div>
+            <span class="tool-badge">무료 도구 #1 · 5초 자동 변환</span>
+            <h3>스마트스토어 · 쿠팡 · 배민 이미지 규격 변환기</h3>
+            <p>폰 사진 1장만 올리면 스마트스토어(1000×1000), 쿠팡, 배달의민족(4:3), 인스타(4:5·9:16) 규격으로 한 번에 맞추고 ZIP으로 내려받습니다. 서버에 사진이 저장되지 않습니다.</p>
+          </div>
+          <a href="https://thryu007-sys.github.io/selleroneshot-resizer/" target="_blank" rel="noopener" class="btn btn-gold" style="width:100%;">무료 이미지 규격 변환기 열기 ↗</a>
+        </div>
+        <div class="tool-card">
+          <div>
+            <span class="tool-badge">무료 도구 #2 · 15초 실시간 재생</span>
+            <h3>우리 가게 움직이는 TV 메뉴판 15초 미리보기</h3>
+            <p>가게 이름과 대표 메뉴 3개만 입력하면 매장 벽면 TV·모니터용 디지털 메뉴판이 15초 모션으로 바로 재생됩니다. 카페·식당·베이커리 4종 테마를 무료 체험해 보세요.</p>
+          </div>
+          <a href="https://thryu007-sys.github.io/selleroneshot-menu/" target="_blank" rel="noopener" class="btn btn-gold" style="width:100%;">15초 TV 메뉴판 미리보기 열기 ↗</a>
         </div>
       </div>
     </div>
